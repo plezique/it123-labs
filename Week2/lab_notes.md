@@ -7,3 +7,5 @@
 ## VM settings screen
 
 ![VM settings screen](./VM%20settings%20screen.png)
+
+![VM settings screen 2](./VM%20settings%20screen%202.png)
